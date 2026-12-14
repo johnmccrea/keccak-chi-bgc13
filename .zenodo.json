@@ -1,0 +1,16 @@
+{
+  "title": "keccak-chi-bgc13: code and record files for a certified proof that the bitslice gate complexity of the Keccak chi S-box is 13",
+  "description": "<p>Encoder, run and checking code, run manifest and soundness proof for a machine-checked proof that no bitslice circuit of 12 or fewer gates computes the Keccak chi S-box, which with Stoffelen's 13-gate circuit gives BGC(chi) = 13.</p><p>The technical record is at https://doi.org/10.5281/zenodo.25029301. The 10,245 DRAT proofs are deposited separately at https://doi.org/10.5281/zenodo.25028692.</p>",
+  "upload_type": "software",
+  "creators": [
+    { "name": "McCrea, John", "affiliation": "McCrea Industries" }
+  ],
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["S-box", "Keccak", "SHA-3", "SAT", "exact synthesis", "DRAT", "bitslice gate complexity"],
+  "related_identifiers": [
+    { "identifier": "https://doi.org/10.5281/zenodo.25029301", "relation": "isSupplementTo", "resource_type": "publication-report" },
+    { "identifier": "https://doi.org/10.5281/zenodo.25028692", "relation": "isSupplementedBy", "resource_type": "dataset" }
+  ]
+}

@@ -1,0 +1,20 @@
+mode bgc
+sbox keccak
+g1 = NOT x2
+g2 = AND g1 x3
+g3 = XOR g2 x1
+g4 = NOT x4
+g5 = AND g4 x0
+g6 = XOR x3 g5
+g7 = OR x3 g4
+g8 = XOR g1 g7
+g9 = NOT x0
+g10 = OR g3 g1
+g11 = AND g9 x1
+g12 = XOR g10 g9
+g13 = XOR x4 g11
+y0 = g12
+y1 = g3
+y2 = g8
+y3 = g6
+y4 = g13

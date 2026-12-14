@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use this code or the result, please cite the technical record, as below."
+type: software
+title: "keccak-chi-bgc13: code and record files for a certified proof that the bitslice gate complexity of the Keccak chi S-box is 13"
+authors:
+  - family-names: McCrea
+    given-names: John
+    affiliation: "McCrea Industries"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/johnmccrea/keccak-chi-bgc13"
+abstract: >-
+  Encoder, run and checking code, run manifest and soundness proof for a
+  machine-checked proof that no bitslice circuit of 12 or fewer gates computes
+  the Keccak chi S-box, which with Stoffelen's 13-gate circuit gives
+  BGC(chi) = 13. The 10,245 DRAT proofs are deposited separately.
+keywords:
+  - S-box
+  - Keccak
+  - SHA-3
+  - SAT
+  - exact synthesis
+  - DRAT
+  - bitslice gate complexity
+preferred-citation:
+  type: report
+  title: "Technical record: the bitslice gate complexity of Keccak's χ is 13"
+  authors:
+    - family-names: McCrea
+      given-names: John
+      affiliation: "McCrea Industries"
+  year: 2026
+  version: "1.0"
+  doi: 10.5281/zenodo.25029301
+  url: "https://doi.org/10.5281/zenodo.25029301"
+references:
+  - type: report
+    title: "Technical record: the bitslice gate complexity of Keccak's χ is 13"
+    authors:
+      - family-names: McCrea
+        given-names: John
+    year: 2026
+    doi: 10.5281/zenodo.25029301
+    notes: "Technical record, with the spot-check files and the reviews"
+  - type: data
+    title: "The bitslice gate complexity of Keccak's χ is 13: proof dataset"
+    authors:
+      - family-names: McCrea
+        given-names: John
+    year: 2026
+    doi: 10.5281/zenodo.25028692
+    notes: "Proof dataset: the 10,245 DRAT proofs"
+  - type: conference-paper
+    title: "Optimizing S-box Implementations for Several Criteria using SAT Solvers"
+    authors:
+      - family-names: Stoffelen
+        given-names: Ko
+    year: 2016
+    collection-title: "Fast Software Encryption (FSE 2016)"
+    doi: 10.1007/978-3-662-52993-5_8

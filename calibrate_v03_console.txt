@@ -1,0 +1,104 @@
+=== calibrate_v03.sh started Fri Nov 20 23:01:53 PST 2026
+file ok: sboxes.py
+file ok: encode.py
+file ok: encode2.py
+file ok: encode3.py
+file ok: decode.py
+file ok: decode2.py
+file ok: check_circuit.py
+file ok: check_rules.py
+file ok: check_rule_s.py
+file ok: run_case.py
+file ok: pin_test3.py
+file ok: split_run.py
+file ok: check_split.py
+file ok: stoffelen_chi_bgc13.circuit
+file ok: stoffelen_joltik_bgc10.circuit
+tools ok
+[gc_joltik_k7_atmost3] UNSAT, drat-trim s VERIFIED (0.8s); proof 1f163858dd8d5e28, 3357545 bytes | run folder gc_joltik_k7_atmost3_20261120-230154_34267 | solve 0.9 CPU-s, 1.0s wall | cnf dc72cac55624e452 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:01:56 PST
+  -> as expected (UNSAT)
+[gc_joltik_k8_exact3] SAT, circuit checked (CHECK PASS gc joltik cost 8 (all 16 inputs); RULES PASS (gc joltik, 8 gates); RULE S PASS); circuit 934ae1c720ae9edb | run folder gc_joltik_k8_exact3_20261120-230156_34276 | solve 13.7 CPU-s, 15.9s wall | cnf 343b5b2f41d04344 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:02:12 PST
+  -> as expected (SAT)
+[bgc_joltik_k9_atmost3] UNSAT, drat-trim s VERIFIED (41.0s); proof fcf900f6310ad0bd, 63731171 bytes | run folder bgc_joltik_k9_atmost3_20261120-230212_34334 | solve 36.1 CPU-s, 42.1s wall | cnf 05d6a70c8f41dea1 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:03:35 PST
+  -> as expected (UNSAT)
+[bgc_joltik_k10_exact3] SAT, circuit checked (CHECK PASS bgc joltik cost 10 (all 16 inputs); RULES PASS (bgc joltik, 10 gates); RULE S PASS); circuit 2bf12e265bc4e4f6 | run folder bgc_joltik_k10_exact3_20261120-230335_34736 | solve 8.7 CPU-s, 9.8s wall | cnf 47cb56148377d300 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:03:45 PST
+  -> as expected (SAT)
+[gc_rectangle_k8_atmost3] UNSAT, drat-trim s VERIFIED (12.3s); proof 26ae9462f8053f34, 25221638 bytes | run folder gc_rectangle_k8_atmost3_20261120-230345_34747 | solve 12.2 CPU-s, 13.9s wall | cnf 4c5e1dd8af9d49c8 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:04:11 PST
+  -> as expected (UNSAT)
+[gc_rectangle_k11_atmost3] SAT, circuit checked (CHECK PASS gc rectangle cost 11 (all 16 inputs); RULES PASS (gc rectangle, 11 gates); RULE S PASS); circuit 6d37cb6342551c8d | run folder gc_rectangle_k11_atmost3_20261120-230411_34772 | solve 798.2 CPU-s, 927.4s wall | cnf a2a3ab398983fdee | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:19:39 PST
+  -> as expected (SAT)
+[gc_keccak_k9_atmost3] UNSAT, drat-trim s VERIFIED (51.1s); proof 0d452499545b0b7d, 66999783 bytes | run folder gc_keccak_k9_atmost3_20261120-231939_38676 | solve 50.3 CPU-s, 59.1s wall | cnf 81289a416ab9194f | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:21:29 PST
+  -> as expected (UNSAT)
+[gc_keccak_k13_atmost] SAT, circuit checked (CHECK PASS gc keccak cost 13 (all 32 inputs); RULES PASS (gc keccak, 13 gates)); circuit 1583b720f9c89534 | run folder gc_keccak_k13_atmost_20261120-232129_39189 | solve 1.1 CPU-s, 1.3s wall | cnf 36cb997ce488fa75 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:21:31 PST
+  -> as expected (SAT)
+[bgc_keccak_k13_atmost] SAT, circuit checked (CHECK PASS bgc keccak cost 13 (all 32 inputs); RULES PASS (bgc keccak, 13 gates)); circuit 88ab456600e1f03f | run folder bgc_keccak_k13_atmost_20261120-232131_39197 | solve 21.1 CPU-s, 28.7s wall | cnf a08c5eb8292428b7 | cadical 8e992537496fa8b0, drat-trim f58f63b0f76945d4 | 2026-11-20 23:22:00 PST
+  -> as expected (SAT)
+--- pin_test3.py stoffelen_chi_bgc13.circuit exact
+stage-4 circuit, check_circuit.py: CHECK PASS bgc keccak cost 13 (all 32 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (bgc keccak, 13 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (bgc keccak, 13 gates)
+pinned exact encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py stoffelen_chi_bgc13.circuit atmost
+stage-4 circuit, check_circuit.py: CHECK PASS bgc keccak cost 13 (all 32 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (bgc keccak, 13 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (bgc keccak, 13 gates)
+pinned atmost encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py stoffelen_joltik_bgc10.circuit exact
+stage-4 circuit, check_circuit.py: CHECK PASS bgc joltik cost 10 (all 16 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (bgc joltik, 10 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (bgc joltik, 10 gates)
+pinned exact encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py stoffelen_joltik_bgc10.circuit atmost
+stage-4 circuit, check_circuit.py: CHECK PASS bgc joltik cost 10 (all 16 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (bgc joltik, 10 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (bgc joltik, 10 gates)
+pinned atmost encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py gc_rectangle_k11_atmost3.circuit exact
+stage-4 circuit, check_circuit.py: CHECK PASS gc rectangle cost 11 (all 16 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (gc rectangle, 11 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (gc rectangle, 11 gates)
+pinned exact encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control: the stage-3 circuit already obeys Rule S, so no refusal to test
+--- pin_test3.py gc_rectangle_k11_atmost3.circuit atmost
+stage-4 circuit, check_circuit.py: CHECK PASS gc rectangle cost 11 (all 16 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (gc rectangle, 11 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (gc rectangle, 11 gates)
+pinned atmost encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control: the stage-3 circuit already obeys Rule S, so no refusal to test
+--- pin_test3.py gc_keccak_k13_atmost.circuit exact
+stage-4 circuit, check_circuit.py: CHECK PASS gc keccak cost 13 (all 32 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (gc keccak, 13 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (gc keccak, 13 gates)
+pinned exact encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py gc_keccak_k13_atmost.circuit atmost
+stage-4 circuit, check_circuit.py: CHECK PASS gc keccak cost 13 (all 32 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (gc keccak, 13 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (gc keccak, 13 gates)
+pinned atmost encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py bgc_keccak_k13_atmost.circuit exact
+stage-4 circuit, check_circuit.py: CHECK PASS bgc keccak cost 13 (all 32 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (bgc keccak, 13 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (bgc keccak, 13 gates)
+pinned exact encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+--- pin_test3.py bgc_keccak_k13_atmost.circuit atmost
+stage-4 circuit, check_circuit.py: CHECK PASS bgc keccak cost 13 (all 32 inputs)
+stage-4 circuit, check_rules.py: RULES PASS (bgc keccak, 13 gates)
+stage-4 circuit, check_rule_s.py: RULE S PASS (bgc keccak, 13 gates)
+pinned atmost encode3 formula, stage-4 circuit: SAT: Rule S admits this circuit
+control, stage-3 circuit (breaks Rule S): UNSAT, refused as it should be
+[split_gc_joltik_k7_atmost_ruleS] ALL 8088 PIECES UNSAT, every one drat-trim s VERIFIED: the whole formula is UNSAT | 30.3 CPU-s solving, 258.5s wall, 2 at once
+REBUILD PASS: the pinned encoder (encode3.py) rebuilds base.cnf and base.map.json exactly (gc joltik k=7 atmost; base.cnf dc72cac55624e452)
+SELECTORS PASS: gates 1 and 2: each operand is an exactly-one choice in the formula itself; code variables distinct and in range
+COVERAGE PASS: 8088 pieces cover every combination of gate 1 (and of gate 2 under each gate-1 piece that was split)
+FILES PASS: all 8088 solved piece files were exactly base.cnf plus their unit clauses
+REPLAY PASS: all 8088 kept proofs match their fingerprints and drat-trim verifies each again
+WHOLE FORMULA UNSAT: all 8088 pieces UNSAT, each drat-trim s VERIFIED; REPLAYED: all 8088 proofs checked again
+ok: split run, coverage check and replay
+=== calibrate_v03.sh PASS Fri Nov 20 23:30:26 PST 2026
